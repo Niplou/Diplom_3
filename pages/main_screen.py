@@ -1,6 +1,6 @@
 import allure
 
-from .base_screen import BaseScreen
+from .base_page import BaseScreen
 from utils.data import ApplicationURLs
 from locators.main_screen_locators import MainScreenSelectors
 
